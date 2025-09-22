@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>EDI Transaction Sets</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <h1>EDI Transaction Sets Overview</h1>
+            <nav>
+                <ul>
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#transaction-sets">Transaction Sets</a></li>
+                    <li><a href="#benefits">Benefits</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="overview" class="section">
+        <div class="container">
+            <h2>What is EDI?</h2>
+            <p>Electronic Data Interchange (EDI) is the electronic exchange of business documents such as invoices, purchase orders, shipment notices, and more, between organizations in a standardized format.</p>
+            <p>EDI Transaction Sets enable these exchanges, streamlining processes and reducing errors by automating workflows between trading partners.</p>
+        </div>
+    </section>
+
+    <section id="transaction-sets" class="section">
+        <div class="container">
+            <h2>EDI Transaction Sets</h2>
+            <p>Below are the most common EDI transaction sets used in various industries:</p>
+            
+            <div class="transaction-set">
+                <h3>EDI 204 - Motor Carrier Load Tender</h3>
+                <p>Shippers use this set to tender loads to carriers. It includes shipment details, carrier selection, and pickup instructions.</p>
+            </div>
+
+            <div class="transaction-set">
+                <h3>EDI 210 - Motor Carrier Freight Details and Invoice</h3>
+                <p>This set allows carriers to send invoices to shippers detailing freight charges, including additional fees and discounts.</p>
+            </div>
+
+            <div class="transaction-set">
+                <h3>EDI 211 - Motor Carrier Bill of Lading</h3>
+                <p>The Bill of Lading is exchanged to confirm shipment details, terms of transport, and acknowledgment by the carrier and shipper.</p>
+            </div>
+
+            <div class="transaction-set">
+                <h3>EDI 214 - Transportation Carrier Shipment Status Message</h3>
+                <p>This set provides real-time updates about the shipment’s status, including location and estimated delivery dates.</p>
+            </div>
+
+            <div class="transaction-set">
+                <h3>EDI 856 - Advance Ship Notice (ASN)</h3>
+                <p>The ASN notifies recipients about shipment details before the goods arrive, ensuring smoother processing on receipt.</p>
+            </div>
+
+            <div class="transaction-set">
+                <h3>EDI 997 - Functional Acknowledgment</h3>
+                <p>This set is used for acknowledging the receipt of EDI transactions, indicating whether they are accepted or rejected.</p>
+            </div>
+        </div>
+    </section>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDI 204 - Motor Carrier Load Tender</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <section class="edi-section">
+        <div class="container">
+            <h1>EDI 204 - Motor Carrier Load Tender</h1>
+            <p>The EDI 204 Motor Carrier Load Tender transaction set is used by shippers to notify a carrier of a shipment load, specifying pickup details, shipment instructions, and other relevant information.</p>
+
+            <div class="edi-segment">
+                <h3 class="segment-title">B2: Beginning Segment for Carrier’s Invoice</h3>
+                <div class="segment-description">
+                    <p>This segment marks the start of the load tender transaction and includes critical information like the shipment identification number and the carrier’s SCAC (Standard Carrier Alpha Code).</p>
+                </div>
+            </div>
+
+            <div class="edi-segment">
+                <h3 class="segment-title">B2A: Set Purpose</h3>
+                <div class="segment-description">
+                    <p>This segment indicates the purpose of the transaction set, such as a new load tender or an update to a previously tendered load.</p>
+                </div>
+            </div>
+
+            <div class="edi-segment">
+                <h3 class="segment-title">L11: Business Instructions and Reference Number</h3>
+                <div class="segment-description">
+                    <p>This includes various reference numbers and instructions related to the shipment, such as purchase order numbers or special instructions.</p>
+                </div>
+            </div>
+
+            <div class="edi-segment">
+                <h3 class="segment-title">G62: Date/Time</h3>
+                <div class="segment-description">
+                    <p>Specifies important dates and times related to the load tender, such as requested pickup date and time.</p>
+                </div>
+            </div>
+
+            <div class="edi-segment">
+                <h3 class="segment-title">MS3: Interline Information</h3>
+                <div class="segment-description">
+                    <p>Provides information about interline carriers (other carriers involved in the transportation of the shipment).</p>
+                </div>
+            </div>
+
+            <div class="edi-segment">
+                <h3 class="segment-title">N1: Name</h3>
+                <div class="segment-description">
+                    <p>Identifies parties involved in the shipment, such as the shipper, consignee, and billing party, including names and addresses.</p>
+                </div>
+            </div>
+
+            <div class="edi-segment">
+                <h3 class="segment-title">S5: Stop-off Details</h3>
+                <div class="segment-description">
+                    <p>Provides details about any stop-offs (intermediate stops between the initial shipment and final delivery) required during the transport of the shipment.</p>
+                </div>
+            </div>
+
+            <div class="edi-segment">
+                <h3 class="segment-title">LX: Assigned Number</h3>
+                <div class="segment-description">
+                    <p>Introduces a sequence or loop of details, often used before detailing specific shipment items or orders.</p>
+                </div>
+            </div>
+
+            <div class="edi-segment">
+                <h3 class="segment-title">L5: Marks and Numbers Description</h3>
+                <div class="segment-description">
+                    <p>Provides descriptions of the items being shipped, including any necessary marks and numbers for identification.</p>
+                </div>
+            </div>
+
+            <div class="edi-segment">
+                <h3 class="segment-title">H3: Special Handling Instructions</h3>
+                <div class="segment-description">
+                    <p>Details any special handling instructions required for the shipment.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
+
+    
+
+    <section id="benefits" class="section">
+        <div class="container">
+            <h2>Benefits of EDI</h2>
+            <ul>
+                <li>Reduces operational costs by eliminating paper-based processes.</li>
+                <li>Increases efficiency and speed of business transactions.</li>
+                <li>Improves data accuracy by reducing human errors.</li>
+                <li>Enhances compliance with industry regulations.</li>
+                <li>Streamlines communication between business partners.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>If you have any questions or need further information, feel free to contact us:</p>
+            <form action="#" method="POST">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+    
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 EDI Transaction Sets. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
